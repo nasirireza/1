@@ -132,3 +132,33 @@ footer {
   color: var(--text-light);
   line-height: 1.4;
 }
+
+@media (max-width: 768px) {
+  nav ul {
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  main {
+    padding: 1rem;
+  }
+
+  .skill-card {
+    min-width: 150px;
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  header {
+    padding: 1rem 0;
+  }
+
+  section {
+    margin-bottom: 1.5rem;
+  }
+
+  .skills-grid {
+    gap: 1rem;
+  }
+}
