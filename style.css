@@ -106,3 +106,29 @@ footer {
   border-top: 1px solid #e5e7eb;
   color: var(--text-light);
 }
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.skill-card {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.skill-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-dark);
+}
+
+.skill-card p {
+  font-size: 0.875rem;
+  color: var(--text-light);
+  line-height: 1.4;
+}
