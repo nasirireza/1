@@ -5,18 +5,34 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>رضا نصیری | وب‌سایت شخصی</title>
     <link rel="stylesheet" href="style.css">
+    <noscript>
+        <style>
+            .menu-toggle { display: none !important; }
+            .site-nav { display: flex !important; }
+            .header-controls { position: static !important; }
+        </style>
+    </noscript>
 </head>
 <body>
-    <header class="site-header">
+    <header class="site-header" role="banner">
         <div class="header-container">
-            <h1 class="site-name">رضا نصیری</h1>
-            <nav class="site-nav">
-                <ul>
-                    <li><a href="#about">درباره من</a></li>
-                    <li><a href="#skills">مهارت‌ها</a></li>
-                    <li><a href="#contact">تماس با من</a></li>
+            <a href="#home" class="brand-link" aria-label="رضا نصیری - صفحه اصلی">
+                <span class="brand-name">رضا نصیری</span>
+            </a>
+            <button class="menu-toggle" aria-label="منو را باز و بسته کن" aria-expanded="false" aria-controls="main-nav">
+                <span class="hamburger" aria-hidden="true"></span>
+            </button>
+            <nav id="main-nav" class="site-nav" role="navigation" aria-label="منوی اصلی">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link">درباره من</a></li>
+                    <li><a href="#skills" class="nav-link">مهارت‌ها</a></li>
+                    <li><a href="#contact" class="nav-link">تماس با من</a></li>
                 </ul>
             </nav>
+            <div class="header-controls">
+                <button class="lang-toggle" aria-label="زبان را تغییر دهد">EN</button>
+                <button class="theme-toggle" aria-label="تم را تغییر دهد">🌙</button>
+            </div>
         </div>
     </header>
     <main>
@@ -91,5 +107,6 @@
     <footer>
         <p>تمامی حقوق محفوظ است &copy; ۲۰۲۶</p>
     </footer>
+    <script src="header.js"></script>
 </body>
 </html>
