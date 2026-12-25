@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>رضا نصیری | وب‌سایت شخصی</title>
+    <title data-trans="title">رضا نصیری | وب‌سایت شخصی</title>
     <link rel="stylesheet" href="style.css">
     <noscript>
         <style>
@@ -16,7 +16,7 @@
 <body>
     <header class="site-header" role="banner">
         <div class="header-container">
-            <a href="#home" class="brand-link" aria-label="رضا نصیری - صفحه اصلی">
+            <a href="#about" class="brand-link" aria-label="رضا نصیری - Home">
                 <span class="brand-name">رضا نصیری</span>
             </a>
             <button class="menu-toggle" aria-label="منو را باز و بسته کن" aria-expanded="false" aria-controls="main-nav">
@@ -24,61 +24,74 @@
             </button>
             <nav id="main-nav" class="site-nav" role="navigation" aria-label="منوی اصلی">
                 <ul class="nav-list">
-                    <li><a href="#about" class="nav-link">درباره من</a></li>
-                    <li><a href="#skills" class="nav-link">مهارت‌ها</a></li>
-                    <li><a href="#contact" class="nav-link">تماس با من</a></li>
+                    <li><a href="#about" class="nav-link" data-key="nav.about">درباره من</a></li>
+                    <li><a href="#skills" class="nav-link" data-key="nav.skills">مهارت‌ها</a></li>
+                    <li><a href="#contact" class="nav-link" data-key="nav.contact">تماس با من</a></li>
                 </ul>
             </nav>
             <div class="header-controls">
-                <button class="lang-toggle" aria-label="زبان را تغییر دهد">EN</button>
-                <button class="theme-toggle" aria-label="تم را تغییر دهد">🌙</button>
+                <button class="lang-toggle" aria-label="زبان را تغییر دهد" aria-pressed="false">EN</button>
+                <button class="theme-toggle" aria-label="تم را تغییر دهد" aria-pressed="false">🌙</button>
             </div>
         </div>
     </header>
     <main>
         <section id="about" class="hero-section">
-            <div class="hero-content">
-                <div class="badge">توسعه‌دهنده وب</div>
-                <h2 class="hero-title">ایده‌ها را به تجربه‌های دیجیتال تبدیل می‌کنم.</h2>
-                <p class="hero-description">
-                    من در حال ساخت تجربه‌های وب آرامش‌بخش و کارآمد هستم. 
-                    با استفاده از فناوری‌های مدرن، به شما کمک می‌کنم ایده‌هایتان را به واقعیت تبدیل کنم.
-                </p>
-                <div class="hero-actions">
-                    <a href="#skills" class="btn btn-primary">مهارت‌ها را ببینید</a>
-                    <a href="#contact" class="btn btn-secondary">شروع کنید</a>
+            <div class="hero-container">
+                <div class="hero-graphic" aria-hidden="true">
+                    <div class="silver-cube">
+                        <div class="cube-face front"></div>
+                        <div class="cube-face back"></div>
+                        <div class="cube-face right"></div>
+                        <div class="cube-face left"></div>
+                        <div class="cube-face top"></div>
+                        <div class="cube-face bottom"></div>
+                        <div class="cube-inner"></div>
+                    </div>
+                </div>
+                <div class="hero-text">
+                    <div class="badge" data-key="hero.badge">توسعه‌دهنده وب</div>
+                    <h1 class="hero-title" data-key="hero.title">ایده‌ها را به تجربه‌های دیجیتال تبدیل می‌کنم.</h1>
+                    <p class="hero-description" data-key="hero.description">
+                        من در حال ساخت تجربه‌های وب آرامش‌بخش و کارآمد هستم. 
+                        با استفاده از فناوری‌های مدرن، به شما کمک می‌کنم ایده‌هایتان را به واقعیت تبدیل کنم.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#skills" class="btn btn-primary" data-key="hero.cta.viewSkills">مهارت‌ها را ببینید</a>
+                        <a href="#contact" class="btn btn-secondary" data-key="hero.cta.start">شروع کنید</a>
+                    </div>
                 </div>
             </div>
         </section>
         <section id="skills">
-            <h2>مهارت‌ها</h2>
+            <h2 data-key="skills.title">مهارت‌ها</h2>
             <div class="skills-grid">
                 <article class="skill-card">
                     <div class="skill-container">
                         <div class="skill-icon">🌐</div>
-                        <h3>HTML</h3>
-                        <p class="skill-desc">زبان نشانه‌گذاری ساختار وب</p>
+                        <h3 data-key="skills.html">HTML</h3>
+                        <p class="skill-desc" data-key="skills.htmlDesc">زبان نشانه‌گذاری ساختار وب</p>
                     </div>
                 </article>
                 <article class="skill-card">
                     <div class="skill-container">
                         <div class="skill-icon">🎨</div>
-                        <h3>CSS</h3>
-                        <p class="skill-desc">استایل‌نویسی و طراحی گرافیکی</p>
+                        <h3 data-key="skills.css">CSS</h3>
+                        <p class="skill-desc" data-key="skills.cssDesc">استایل‌نویسی و طراحی گرافیکی</p>
                     </div>
                 </article>
                 <article class="skill-card">
                     <div class="skill-container">
                         <div class="skill-icon">⚡</div>
-                        <h3>JavaScript</h3>
-                        <p class="skill-desc">برنامه‌نویسی تعاملی و پویا</p>
+                        <h3 data-key="skills.js">JavaScript</h3>
+                        <p class="skill-desc" data-key="skills.jsDesc">برنامه‌نویسی تعاملی و پویا</p>
                     </div>
                 </article>
             </div>
         </section>
         <section id="contact" class="contact-section">
-            <h2 class="contact-title">آماده همکاری هستید؟</h2>
-            <p class="contact-description">
+            <h2 class="contact-title" data-key="contact.title">آماده همکاری هستید؟</h2>
+            <p class="contact-description" data-key="contact.description">
                 خوشحال می‌شوم درباره ایده‌ها، همکاری‌های حرفه‌ای یا پروژه‌های جدید با شما گفتگو کنم. 
                 برای شروع یک ارتباط، از طریق راه‌های زیر با من در تماس باشید.
             </p>
@@ -86,27 +99,27 @@
                 <div class="contact-item">
                     <div class="contact-icon">📧</div>
                     <div class="contact-content">
-                        <h3 class="contact-label">ایمیل</h3>
+                        <h3 class="contact-label" data-key="contact.email">ایمیل</h3>
                         <a href="mailto:reza97ns@gmail.com" class="contact-link">reza97ns@gmail.com</a>
                     </div>
                 </div>
                 <div class="contact-item">
                     <div class="contact-icon">📱</div>
                     <div class="contact-content">
-                        <h3 class="contact-label">تلفن</h3>
+                        <h3 class="contact-label" data-key="contact.phone">تلفن</h3>
                         <a href="tel:09162428951" class="contact-link">09162428951</a>
                     </div>
                 </div>
             </div>
             <div class="contact-actions">
-                <a href="mailto:reza97ns@gmail.com" class="btn btn-primary">ارسال ایمیل</a>
-                <a href="tel:09162428951" class="btn btn-secondary">تماس تلفنی</a>
+                <a href="mailto:reza97ns@gmail.com" class="btn btn-primary" data-key="contact.sendEmail">ارسال ایمیل</a>
+                <a href="tel:09162428951" class="btn btn-secondary" data-key="contact.phoneCall">تماس تلفنی</a>
             </div>
         </section>
     </main>
-    <footer>
-        <p>تمامی حقوق محفوظ است &copy; ۲۰۲۶</p>
+    <footer data-key="footer">
+        <p>تمامی حقوق محفوظ است © ۲۰۲۶</p>
     </footer>
-    <script src="header.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
